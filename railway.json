@@ -1,0 +1,10 @@
+{
+  "build": {
+    "builder": "paketo",
+    "buildpacks": [
+      {
+        "uri": "heroku/python"
+      }
+    ]
+  }
+}
